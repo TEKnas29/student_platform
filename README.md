@@ -38,7 +38,7 @@ student_platform/
 
 ### 1️⃣ Clone & Install
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/TEKnas29/student_platform.git
 cd student_platform
 python -m venv venv
 source venv/bin/activate   # Windows: venv\Scripts\activate
@@ -123,5 +123,4 @@ curl http://127.0.0.1:5000/students/1/highest
 
 ## 🛠️ Development Notes
 - Status values are fixed (`Building Application`, `Offer Received`, etc.).  
-- Tie-breaker for highest intake = earliest intake date.  
-- Defaults to SQLite if no `DATABASE_URL` is set.  
+- Tie-breaker for highest intake = earliest intake date. 
